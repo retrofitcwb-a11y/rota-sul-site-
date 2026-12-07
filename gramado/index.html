@@ -68,6 +68,7 @@
     height:64px;
   }
   .logo{font-family:'Fraunces', serif; font-weight:600; font-size:18px; color:var(--azul);}
+  .logo a{color:inherit; text-decoration:none;}
   .logo span{color:var(--laranja);}
   .navlinks{display:flex; gap:22px; font-size:14px; font-weight:500;}
   .navlinks a{text-decoration:none; color:var(--texto-suave);}
@@ -251,7 +252,7 @@
 
 <nav>
   <div class="container">
-    <div class="logo">rota <span>sul</span></div>
+    <div class="logo"><a href="/">rota <span>sul</span></a></div>
     <div class="navlinks">
       <a href="#fazer">o que fazer</a>
       <a href="#sabores">sabores</a>
@@ -267,10 +268,10 @@
     <h1>Gramado</h1>
     <p>Entre chalés de pedra e neblina de inverno, a cidade que virou sinônimo de romantismo na serra gaúcha guarda tanto os clássicos quanto rotas que só quem mora aqui conhece.</p>
     <div class="hero-tags">
-      <span class="tag">romântico</span>
-      <span class="tag">gastronomia</span>
-      <span class="tag">inverno</span>
-      <span class="tag">natureza</span>
+      <a class="tag" href="/#destinos">romântico</a>
+      <a class="tag" href="/#destinos">gastronomia</a>
+      <a class="tag" href="/#destinos">inverno</a>
+      <a class="tag" href="/#destinos">natureza</a>
     </div>
   </div>
 </header>

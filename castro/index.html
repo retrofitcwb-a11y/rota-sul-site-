@@ -41,6 +41,7 @@
   nav{position:sticky; top:0; z-index:10; background:rgba(245,242,234,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--linha);}
   nav .container{display:flex; align-items:center; justify-content:space-between; height:64px;}
   .logo{font-family:'Fraunces', serif; font-weight:600; font-size:18px; color:var(--azul);}
+  .logo a{color:inherit; text-decoration:none;}
   .logo span{color:var(--laranja);}
   .navlinks{display:flex; gap:22px; font-size:14px; font-weight:500;}
   .navlinks a{text-decoration:none; color:var(--texto-suave);}
@@ -52,7 +53,7 @@
   .hero h1{color:#fff; font-size:56px; line-height:1.02; margin:18px 0 20px;}
   .hero p{max-width:520px; font-size:17px; color:#D9E2EA;}
   .hero-tags{display:flex; gap:10px; margin-top:26px; flex-wrap:wrap;}
-  .tag{font-size:12px; font-weight:600; padding:6px 14px; border-radius:100px; border:1px solid rgba(255,255,255,0.25); color:#fff;}
+  .tag{font-size:12px; font-weight:600; padding:6px 14px; border-radius:100px; border:1px solid rgba(255,255,255,0.25); color:#fff; text-decoration:none;}
   section{padding:64px 0;}
   section + section{border-top:1px solid var(--linha);}
   .editorial p{font-size:19px; max-width:640px; color:var(--texto);}
@@ -116,10 +117,10 @@
     <h1>Castro</h1>
     <p>Uma das cidades mais antigas do Paraná, Castro combina tradição agropecuária com a herança holandesa de Castrolanda e as paisagens dos Campos Gerais.</p>
     <div class="hero-tags">
-      <span class="tag">natureza</span>
-      <span class="tag">história</span>
-      <span class="tag">rural</span>
-      <span class="tag">holandesa</span>
+      <a class="tag" href="/#destinos">natureza</a>
+      <a class="tag" href="/#destinos">história</a>
+      <a class="tag" href="/#destinos">rural</a>
+      <a class="tag" href="/#destinos">holandesa</a>
     </div>
   </div>
 </header>
