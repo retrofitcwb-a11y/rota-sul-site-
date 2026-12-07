@@ -5,7 +5,7 @@
 <link>https://rota-sul.netlify.app/</link>
 <description>Guias completos de cidades do Paraná, Santa Catarina e Rio Grande do Sul: o que fazer, onde comer, onde ficar e agenda de eventos.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:00:00 -0300</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:00:00 -0300</lastBuildDate>
   <item>
     <title>Curitiba — Rota Sul</title>
     <link>https://rota-sul.netlify.app/curitiba</link>
@@ -82,6 +82,160 @@
     <guid>https://rota-sul.netlify.app/gramado</guid>
     <description>Guia completo de Gramado: o que fazer, onde comer, onde ficar e agenda de eventos.</description>
     <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Florianópolis — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/florianopolis</link>
+    <guid>https://rota-sul.netlify.app/florianopolis</guid>
+    <description>Guia de Florianópolis: praias, lagoa, centro histórico e gastronomia açoriana na capital de Santa Catarina.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Balneário Camboriú — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/balneario-camboriu</link>
+    <guid>https://rota-sul.netlify.app/balneario-camboriu</guid>
+    <description>Guia de Balneário Camboriú: Praia Central, Parque Unipraias, Cristo Luz e a vida noturna do litoral catarinense.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Blumenau — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/blumenau</link>
+    <guid>https://rota-sul.netlify.app/blumenau</guid>
+    <description>Guia de Blumenau: Vila Germânica, arquitetura enxaimel, cervejarias e a Oktoberfest no Vale do Itajaí.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Joinville — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/joinville</link>
+    <guid>https://rota-sul.netlify.app/joinville</guid>
+    <description>Guia de Joinville: Rua das Palmeiras, museus da imigração, mirante e a Cidade da Dança em Santa Catarina.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Pomerode — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/pomerode</link>
+    <guid>https://rota-sul.netlify.app/pomerode</guid>
+    <description>Guia de Pomerode: Rota do Enxaimel, Zoo Pomerode, museus e a cidade mais alemã do Brasil.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>São Francisco do Sul — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/sao-francisco-do-sul</link>
+    <guid>https://rota-sul.netlify.app/sao-francisco-do-sul</guid>
+    <description>Guia de São Francisco do Sul: centro histórico colonial, Museu Nacional do Mar e as praias da ilha mais antiga de Santa Catarina.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Laguna — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/laguna</link>
+    <guid>https://rota-sul.netlify.app/laguna</guid>
+    <description>Guia de Laguna: a pesca com os botos, o centro histórico de Anita Garibaldi e o Farol de Santa Marta.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Urubici — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/urubici</link>
+    <guid>https://rota-sul.netlify.app/urubici</guid>
+    <description>Guia de Urubici: Morro da Igreja, Pedra Furada, Cascata do Avencal e a Serra do Corvo Branco.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>São Joaquim — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/sao-joaquim</link>
+    <guid>https://rota-sul.netlify.app/sao-joaquim</guid>
+    <description>Guia de São Joaquim: vinícolas de altitude, maçã, frio e geada na cidade mais alta de Santa Catarina.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Bombinhas — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/bombinhas</link>
+    <guid>https://rota-sul.netlify.app/bombinhas</guid>
+    <description>Guia de Bombinhas: praias de água clara, mergulho na Reserva do Arvoredo e a capital do mergulho ecológico.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Penha — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/penha</link>
+    <guid>https://rota-sul.netlify.app/penha</guid>
+    <description>Guia de Penha: Beto Carrero World, praias de baía e a Capital Nacional do Marisco.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Londrina — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/londrina</link>
+    <guid>https://rota-sul.netlify.app/londrina</guid>
+    <description>Guia de Londrina: Lago Igapó, museus, catedral e gastronomia na maior cidade do norte do Paraná.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Maringá — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/maringa</link>
+    <guid>https://rota-sul.netlify.app/maringa</guid>
+    <description>Guia de Maringá: catedral, Parque do Ingá, Parque do Japão e gastronomia na Cidade Canção.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Cascavel — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/cascavel</link>
+    <guid>https://rota-sul.netlify.app/cascavel</guid>
+    <description>Guia de Cascavel: Lago Municipal, Parque Ecológico Paulo Gorski, zoológico e catedral na capital do oeste.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Guarapuava — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/guarapuava</link>
+    <guid>https://rota-sul.netlify.app/guarapuava</guid>
+    <description>Guia de Guarapuava: Salto São Francisco, Parque das Araucárias, Parque do Lago e cultura tropeira no planalto.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Prudentópolis — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/prudentopolis</link>
+    <guid>https://rota-sul.netlify.app/prudentopolis</guid>
+    <description>Guia de Prudentópolis: Salto São João, Salto Sete e a cultura ucraniana na Terra das Cachoeiras Gigantes.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>São José dos Pinhais — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/sao-jose-dos-pinhais</link>
+    <guid>https://rota-sul.netlify.app/sao-jose-dos-pinhais</guid>
+    <description>Guia de São José dos Pinhais: Caminho do Vinho, Parque São José, colônias e gastronomia colonial na região metropolitana.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Pato Branco — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/pato-branco</link>
+    <guid>https://rota-sul.netlify.app/pato-branco</guid>
+    <description>Guia de Pato Branco: Parque do Alvorecer, Praça Presidente Vargas e museu na capital da tecnologia do sudoeste.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>União da Vitória — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/uniao-da-vitoria</link>
+    <guid>https://rota-sul.netlify.app/uniao-da-vitoria</guid>
+    <description>Guia de União da Vitória: Morro do Cristo, Estação União e o rio Iguaçu nas cidades gêmeas do vale.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Telêmaco Borba — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/telemaco-borba</link>
+    <guid>https://rota-sul.netlify.app/telemaco-borba</guid>
+    <description>Guia de Telêmaco Borba: Bonde Aéreo, Parque Ecológico Samuel Klabin e o rio Tibagi nos Campos Gerais.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Umuarama — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/umuarama</link>
+    <guid>https://rota-sul.netlify.app/umuarama</guid>
+    <description>Guia de Umuarama: Lago Aratimbó, Bosque Uirapuru, Feira do Produtor e a Capital da Amizade.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Paranavaí — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/paranavai</link>
+    <guid>https://rota-sul.netlify.app/paranavai</guid>
+    <description>Guia de Paranavaí: Parque do Ingá, Santuário do Carmo e museu dos pioneiros no noroeste do Paraná.</description>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
   </item>
 </channel>
 </rss>
