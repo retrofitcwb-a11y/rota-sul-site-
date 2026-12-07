@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Castro — Rota Sul</title>
+<meta name="description" content="Guia de Castro: moinho holandês de Castrolanda, produção leiteira e história dos Campos Gerais.">
+<meta property="og:title" content="Castro — Rota Sul">
+<meta property="og:description" content="Guia de Castro: moinho holandês de Castrolanda, produção leiteira e história dos Campos Gerais.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rota-sul.netlify.app/castro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://rota-sul.netlify.app/imagens/castro.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Castro — Rota Sul">
+<meta name="twitter:description" content="Guia de Castro: moinho holandês de Castrolanda, produção leiteira e história dos Campos Gerais.">
+<link rel="canonical" href="https://rota-sul.netlify.app/castro">
+<link rel="alternate" type="application/rss+xml" title="Rota Sul" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --azul: #0B2D4A;
+    --azul-2: #123A5E;
+    --amarelo: #F4B400;
+    --laranja: #E8622C;
+    --bg: #F5F2EA;
+    --card: #FFFFFF;
+    --texto: #2B2B28;
+    --texto-suave: #6B6862;
+    --linha: #E4DFD2;
+    --radius: 14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--texto); font-family:'Inter', sans-serif; line-height:1.6;}
+  h1,h2,h3{font-family:'Fraunces', serif; font-weight:600; color:var(--azul); letter-spacing:-0.01em;}
+  a{color:inherit;}
+  .eyebrow{font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--laranja); display:flex; align-items:center; gap:8px;}
+  .eyebrow::before{content:""; width:22px; height:22px; border:1.5px solid var(--laranja); border-radius:50%; display:inline-block;}
+  .container{max-width:900px; margin:0 auto; padding:0 24px;}
+  nav{position:sticky; top:0; z-index:10; background:rgba(245,242,234,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--linha);}
+  nav .container{display:flex; align-items:center; justify-content:space-between; height:64px;}
+  .logo{font-family:'Fraunces', serif; font-weight:600; font-size:18px; color:var(--azul);}
+  .logo span{color:var(--laranja);}
+  .navlinks{display:flex; gap:22px; font-size:14px; font-weight:500;}
+  .navlinks a{text-decoration:none; color:var(--texto-suave);}
+  .navlinks a:hover{color:var(--azul);}
+  .hero{background:linear-gradient(160deg, var(--azul) 0%, var(--azul-2) 100%); color:#fff; padding:90px 0 70px; position:relative; overflow:hidden;}
+  .hero::after{content:""; position:absolute; right:-60px; top:-60px; width:260px; height:260px; border:1.5px solid rgba(244,180,0,0.35); border-radius:50%;}
+  .hero .eyebrow{color:var(--amarelo);}
+  .hero .eyebrow::before{border-color:var(--amarelo);}
+  .hero h1{color:#fff; font-size:56px; line-height:1.02; margin:18px 0 20px;}
+  .hero p{max-width:520px; font-size:17px; color:#D9E2EA;}
+  .hero-tags{display:flex; gap:10px; margin-top:26px; flex-wrap:wrap;}
+  .tag{font-size:12px; font-weight:600; padding:6px 14px; border-radius:100px; border:1px solid rgba(255,255,255,0.25); color:#fff;}
+  section{padding:64px 0;}
+  section + section{border-top:1px solid var(--linha);}
+  .editorial p{font-size:19px; max-width:640px; color:var(--texto);}
+  .editorial p::first-letter{font-family:'Fraunces', serif; font-size:64px; font-weight:600; color:var(--laranja); float:left; line-height:0.8; margin:6px 10px 0 0;}
+  .editorial h2{font-size:13px; margin-bottom:18px;}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:28px;}
+  .card{background:var(--card); border:1px solid var(--linha); border-radius:var(--radius); padding:24px;}
+  .card h3{font-size:19px; margin-bottom:6px;}
+  .card p{font-size:14px; color:var(--texto-suave);}
+  .card .badge{display:inline-block; font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--azul); background:#EAF0F5; padding:3px 10px; border-radius:100px; margin-bottom:10px;}
+  .sabores-row{display:flex; gap:16px; overflow-x:auto; margin-top:28px; padding-bottom:8px;}
+  .sabor{min-width:200px; background:var(--card); border:1px solid var(--linha); border-radius:var(--radius); padding:20px;}
+  .sabor h3{font-size:16px; margin-bottom:4px;}
+  .sabor p{font-size:13px; color:var(--texto-suave);}
+  .evento{display:flex; gap:18px; padding:18px 0; border-bottom:1px solid var(--linha); align-items:center;}
+  .evento:last-child{border-bottom:none;}
+  .data{font-family:'IBM Plex Mono', monospace; background:var(--azul); color:#fff; border-radius:10px; padding:10px 14px; text-align:center; min-width:64px; font-size:12px; line-height:1.2;}
+  .data strong{display:block; font-size:18px;}
+  .evento h3{font-size:16px;}
+  .evento p{font-size:13px; color:var(--texto-suave);}
+  .hotel{background:var(--card); border:1px solid var(--linha); border-radius:var(--radius); padding:22px; display:flex; justify-content:space-between; gap:16px; align-items:flex-start; margin-top:16px;}
+  .hotel h3{font-size:17px; margin-bottom:4px;}
+  .hotel p{font-size:13px; color:var(--texto-suave);}
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px;}
+  .info-item .rotulo{font-family:'IBM Plex Mono', monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.06em; color:var(--texto-suave); margin-bottom:6px;}
+  .info-item .valor{font-size:16px; font-weight:500; color:var(--azul);}
+  .recomenda{background:var(--azul); color:#fff; border-radius:20px; padding:36px; position:relative;}
+  .recomenda .eyebrow{color:var(--amarelo);}
+  .recomenda .eyebrow::before{border-color:var(--amarelo);}
+  .recomenda p{font-size:17px; margin-top:14px; max-width:600px; color:#E4EAF0;}
+  footer{padding:34px 0; font-size:12px; color:var(--texto-suave); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  footer a{text-decoration:underline;}
+  @media (max-width:640px){
+    .hero h1{font-size:38px;}
+    .grid2, .grid3{grid-template-columns:1fr;}
+    .hotel{flex-direction:column;}
+  }
+  .hero-foto{width:100%; height:380px; object-fit:cover; display:block;}
+  .foto-legenda{font-size:12px; color:var(--texto-suave); text-align:right; padding:8px 24px 0;}
+  .btn-reservar{display:inline-block; margin-top:12px; background:var(--laranja); color:#fff; padding:10px 18px; border-radius:8px; font-weight:600; font-size:14px;}
+  .nota-afiliado{font-size:13px; color:var(--texto-suave); margin-top:16px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo"><a href="/">rota <span>sul</span></a></div>
+    <div class="navlinks">
+      <a href="#fazer">o que fazer</a>
+      <a href="#sabores">sabores</a>
+      <a href="#agenda">agenda</a>
+      <a href="#ficar">onde ficar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="eyebrow">campos gerais</div>
+    <h1>Castro</h1>
+    <p>Uma das cidades mais antigas do Paraná, Castro combina tradição agropecuária com a herança holandesa de Castrolanda e as paisagens dos Campos Gerais.</p>
+    <div class="hero-tags">
+      <span class="tag">natureza</span>
+      <span class="tag">história</span>
+      <span class="tag">rural</span>
+      <span class="tag">holandesa</span>
+    </div>
+  </div>
+</header>
+
+<figure style="margin:0;">
+  <img class="hero-foto" src="/imagens/castro.jpg" alt="Moinho holandês de Castrolanda, Castro">
+  <figcaption class="foto-legenda">Imagem fotográfica gerada por IA — Rota Sul</figcaption>
+</figure>
+
+<section class="editorial">
+  <div class="container">
+    <div class="eyebrow">abertura</div>
+    <p>Castro é conhecida no Paraná pela força da produção leiteira, mas para o visitante o destaque é cultural: o Centro Cultural Castrolanda, com moinho, museu e restaurante, recebe visitantes o ano inteiro.</p>
+  </div>
+</section>
+
+<section id="fazer">
+  <div class="container">
+    <div class="eyebrow">o que fazer</div>
+    <h2>Roteiros pela cidade</h2>
+    <div class="grid2">
+      <div class="card">
+        <span class="badge">clássico</span>
+        <h3>Centro Cultural Castrolanda</h3>
+        <p>Moinho holandês De Immigrant, museu da imigração e restaurante, no distrito de Castrolanda.</p>
+      </div>
+      <div class="card">
+        <span class="badge">natureza</span>
+        <h3>Cânions do Rio Iapó</h3>
+        <p>Formações rochosas ao longo do rio, com trilhas para observação.</p>
+      </div>
+      <div class="card">
+        <span class="badge">cultura</span>
+        <h3>Museu do Tropeiro</h3>
+        <p>Espaço dedicado à história dos tropeiros que cruzavam a região rumo a São Paulo.</p>
+      </div>
+      <div class="card">
+        <span class="badge">insider</span>
+        <h3>Fazendas históricas</h3>
+        <p>Propriedades rurais antigas que hoje recebem visitantes para turismo rural.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sabores">
+  <div class="container">
+    <div class="eyebrow">sabores da região</div>
+    <h2>O que comer em Castro</h2>
+    <div class="sabores-row">
+      <div class="sabor"><h3>Queijos e derivados do leite</h3><p>Castro é um dos maiores polos leiteiros do Brasil, com produção artesanal disponível localmente.</p></div>
+      <div class="sabor"><h3>Pinhão</h3><p>Presente na culinária de inverno da região.</p></div>
+      <div class="sabor"><h3>Doces de leite</h3><p>Produção colonial ligada à cadeia leiteira da cidade.</p></div>
+      <div class="sabor"><h3>Churrasco campeiro</h3><p>Tradição rural da região dos Campos Gerais.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="container">
+    <div class="eyebrow">agenda e eventos</div>
+    <h2>Nos próximos dias</h2>
+    <div class="evento">
+      <div class="data"><strong>--</strong>---</div>
+      <div>
+        <h3>Agenda em atualização</h3>
+        <p>Em breve, eventos e datas confirmadas desta cidade aparecem aqui automaticamente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ficar">
+  <div class="container">
+    <div class="eyebrow">onde ficar</div>
+    <h2>Hospedagem recomendada</h2>
+    <div class="hotel">
+      <div>
+        <h3>Hospedagem em Castro</h3>
+        <p>Estamos levantando as melhores pousadas e hotéis desta cidade. Em breve, cada sugestão terá um link de reserva por afiliado.</p>
+        <!-- AFILIADO (Trivago ou similar): cole o link de afiliado no botão abaixo e remova este comentário
+        <a class="btn-reservar" href="COLE-AQUI-O-LINK-DE-AFILIADO" target="_blank" rel="nofollow sponsored">Ver ofertas e reservar</a>
+        -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="eyebrow">informações práticas</div>
+    <div class="grid3">
+      <div class="info-item"><div class="rotulo">clima</div><div class="valor">subtropical, invernos frios</div></div>
+      <div class="info-item"><div class="rotulo">como chegar</div><div class="valor">2h20 de Curitiba pela BR-376</div></div>
+      <div class="info-item"><div class="rotulo">melhor época</div><div class="valor">abril a setembro</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="recomenda">
+      <div class="eyebrow">rota sul recomenda</div>
+      <p>Reserve um tempo para o museu do Centro Cultural Castrolanda — é lá que está a história das famílias holandesas que fundaram a colônia em 1951.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex; justify-content:space-between; width:100%;">
+    <span>© 2026 Rota Sul</span>
+    <a href="/privacidade">Política de Privacidade</a> <a href="https://portal-rima-magazine-br.netlify.app">Portal Rima</a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Rota Sul — guia de cidades do sul do Brasil</title>
+<link>https://rota-sul.netlify.app/</link>
+<description>Guias completos de cidades do Paraná, Santa Catarina e Rio Grande do Sul: o que fazer, onde comer, onde ficar e agenda de eventos.</description>
+<language>pt-BR</language>
+<lastBuildDate>Sun, 06 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>Curitiba — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/curitiba</link>
+    <guid>https://rota-sul.netlify.app/curitiba</guid>
+    <description>Guia de Curitiba: parques, arquitetura, gastronomia e cultura na capital do Paraná.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Foz do Iguaçu — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/foz-do-iguacu</link>
+    <guid>https://rota-sul.netlify.app/foz-do-iguacu</guid>
+    <description>Guia de Foz do Iguaçu: Cataratas, Itaipu e a experiência da tríplice fronteira.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Morretes — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/morretes</link>
+    <guid>https://rota-sul.netlify.app/morretes</guid>
+    <description>Guia de Morretes: barreado, arquitetura colonial e a Estrada da Graciosa.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Paranaguá — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/paranagua</link>
+    <guid>https://rota-sul.netlify.app/paranagua</guid>
+    <description>Guia de Paranaguá: porto histórico, centro colonial e portão de entrada para a Ilha do Mel.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Antonina — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/antonina</link>
+    <guid>https://rota-sul.netlify.app/antonina</guid>
+    <description>Guia de Antonina: patrimônio colonial, Baía de Paranaguá e ecoturismo na Serra do Mar.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Guaratuba — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/guaratuba</link>
+    <guid>https://rota-sul.netlify.app/guaratuba</guid>
+    <description>Guia de Guaratuba: praias, baía e o principal balneário do litoral paranaense.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Ponta Grossa — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/ponta-grossa</link>
+    <guid>https://rota-sul.netlify.app/ponta-grossa</guid>
+    <description>Guia de Ponta Grossa: Parque Vila Velha, formações rochosas e os Campos Gerais do Paraná.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Castro — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/castro</link>
+    <guid>https://rota-sul.netlify.app/castro</guid>
+    <description>Guia de Castro: moinho holandês de Castrolanda, produção leiteira e história dos Campos Gerais.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Tibagi — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/tibagi</link>
+    <guid>https://rota-sul.netlify.app/tibagi</guid>
+    <description>Guia de Tibagi: Canyon do Guartelá e ecoturismo nos Campos Gerais do Paraná.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Lapa — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/lapa</link>
+    <guid>https://rota-sul.netlify.app/lapa</guid>
+    <description>Guia da Lapa: cidade histórica da Revolução Federalista e patrimônio colonial no Paraná.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+  <item>
+    <title>Gramado — Rota Sul</title>
+    <link>https://rota-sul.netlify.app/gramado</link>
+    <guid>https://rota-sul.netlify.app/gramado</guid>
+    <description>Guia completo de Gramado: o que fazer, onde comer, onde ficar e agenda de eventos.</description>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 -0300</pubDate>
+  </item>
+</channel>
+</rss>

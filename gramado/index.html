@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gramado — Rota Sul</title>
+<meta name="description" content="Guia completo de Gramado: o que fazer, onde comer, onde ficar e agenda de eventos.">
+<meta property="og:title" content="Gramado — Rota Sul">
+<meta property="og:description" content="Guia completo de Gramado: o que fazer, onde comer, onde ficar e agenda de eventos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rota-sul.netlify.app/gramado">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://rota-sul.netlify.app/imagens/gramado.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gramado — Rota Sul">
+<meta name="twitter:description" content="Guia completo de Gramado: o que fazer, onde comer, onde ficar e agenda de eventos.">
+<link rel="canonical" href="https://rota-sul.netlify.app/gramado">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --azul: #0B2D4A;
+    --azul-2: #123A5E;
+    --amarelo: #F4B400;
+    --laranja: #E8622C;
+    --bg: #F5F2EA;
+    --card: #FFFFFF;
+    --texto: #2B2B28;
+    --texto-suave: #6B6862;
+    --linha: #E4DFD2;
+    --radius: 14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--texto);
+    font-family:'Inter', sans-serif;
+    line-height:1.6;
+  }
+  h1,h2,h3{font-family:'Fraunces', serif; font-weight:600; color:var(--azul); letter-spacing:-0.01em;}
+  a{color:inherit;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--laranja);
+    display:flex; align-items:center; gap:8px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:22px;
+    border:1.5px solid var(--laranja);
+    border-radius:50%;
+    display:inline-block;
+  }
+  .container{max-width:900px; margin:0 auto; padding:0 24px;}
+
+  /* NAV */
+  nav{
+    position:sticky; top:0; z-index:10;
+    background:rgba(245,242,234,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--linha);
+  }
+  nav .container{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .logo{font-family:'Fraunces', serif; font-weight:600; font-size:18px; color:var(--azul);}
+  .logo span{color:var(--laranja);}
+  .navlinks{display:flex; gap:22px; font-size:14px; font-weight:500;}
+  .navlinks a{text-decoration:none; color:var(--texto-suave);}
+  .navlinks a:hover{color:var(--azul);}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(160deg, var(--azul) 0%, var(--azul-2) 100%);
+    color:#fff;
+    padding:90px 0 70px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; right:-60px; top:-60px;
+    width:260px; height:260px;
+    border:1.5px solid rgba(244,180,0,0.35);
+    border-radius:50%;
+  }
+  .hero .eyebrow{color:var(--amarelo);}
+  .hero .eyebrow::before{border-color:var(--amarelo);}
+  .hero h1{
+    color:#fff;
+    font-size:56px;
+    line-height:1.02;
+    margin:18px 0 20px;
+  }
+  .hero p{
+    max-width:520px;
+    font-size:17px;
+    color:#D9E2EA;
+  }
+  .hero-tags{display:flex; gap:10px; margin-top:26px; flex-wrap:wrap;}
+  .tag{
+    font-size:12px; font-weight:600;
+    padding:6px 14px;
+    border-radius:100px;
+    border:1px solid rgba(255,255,255,0.25);
+    color:#fff;
+  }
+
+  section{padding:64px 0;}
+  section + section{border-top:1px solid var(--linha);}
+
+  /* ABERTURA EDITORIAL */
+  .editorial p{
+    font-size:19px;
+    max-width:640px;
+    color:var(--texto);
+  }
+  .editorial p::first-letter{
+    font-family:'Fraunces', serif;
+    font-size:64px;
+    font-weight:600;
+    color:var(--laranja);
+    float:left;
+    line-height:0.8;
+    margin:6px 10px 0 0;
+  }
+  .editorial h2{font-size:13px; margin-bottom:18px;}
+
+  /* O QUE FAZER */
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:28px;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--linha);
+    border-radius:var(--radius);
+    padding:24px;
+  }
+  .card h3{font-size:19px; margin-bottom:6px;}
+  .card p{font-size:14px; color:var(--texto-suave);}
+  .card .badge{
+    display:inline-block;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--azul);
+    background:#EAF0F5;
+    padding:3px 10px;
+    border-radius:100px;
+    margin-bottom:10px;
+  }
+
+  /* SABORES */
+  .sabores-row{
+    display:flex; gap:16px; overflow-x:auto; margin-top:28px; padding-bottom:8px;
+  }
+  .sabor{
+    min-width:200px;
+    background:var(--card);
+    border:1px solid var(--linha);
+    border-radius:var(--radius);
+    padding:20px;
+  }
+  .sabor h3{font-size:16px; margin-bottom:4px;}
+  .sabor p{font-size:13px; color:var(--texto-suave);}
+
+  /* AGENDA */
+  .evento{
+    display:flex; gap:18px;
+    padding:18px 0;
+    border-bottom:1px solid var(--linha);
+    align-items:center;
+  }
+  .evento:last-child{border-bottom:none;}
+  .data{
+    font-family:'IBM Plex Mono', monospace;
+    background:var(--azul);
+    color:#fff;
+    border-radius:10px;
+    padding:10px 14px;
+    text-align:center;
+    min-width:64px;
+    font-size:12px;
+    line-height:1.2;
+  }
+  .data strong{display:block; font-size:18px;}
+  .evento h3{font-size:16px;}
+  .evento p{font-size:13px; color:var(--texto-suave);}
+  .ao-vivo{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; color:var(--laranja);
+    display:flex; align-items:center; gap:6px;
+  }
+  .ao-vivo::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--laranja);}
+
+  /* ONDE FICAR */
+  .hotel{
+    background:var(--card);
+    border:1px solid var(--linha);
+    border-radius:var(--radius);
+    padding:22px;
+    display:flex; justify-content:space-between; gap:16px; align-items:flex-start;
+    margin-top:16px;
+  }
+  .hotel h3{font-size:17px; margin-bottom:4px;}
+  .hotel p{font-size:13px; color:var(--texto-suave);}
+
+  /* INFO PRATICA */
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px;}
+  .info-item{}
+  .info-item .rotulo{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; text-transform:uppercase; letter-spacing:0.06em;
+    color:var(--texto-suave); margin-bottom:6px;
+  }
+  .info-item .valor{font-size:16px; font-weight:500; color:var(--azul);}
+
+  /* RECOMENDA */
+  .recomenda{
+    background:var(--azul);
+    color:#fff;
+    border-radius:20px;
+    padding:36px;
+    position:relative;
+  }
+  .recomenda .eyebrow{color:var(--amarelo);}
+  .recomenda .eyebrow::before{border-color:var(--amarelo);}
+  .recomenda p{font-size:17px; margin-top:14px; max-width:600px; color:#E4EAF0;}
+
+  footer{
+    padding:34px 0;
+    font-size:12px;
+    color:var(--texto-suave);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+  footer a{text-decoration:underline;}
+
+  @media (max-width:640px){
+    .hero h1{font-size:38px;}
+    .grid2, .grid3{grid-template-columns:1fr;}
+    .hotel{flex-direction:column;}
+  }
+  .hero-foto{width:100%; height:380px; object-fit:cover; display:block;}
+  .foto-legenda{font-size:12px; color:var(--texto-suave); text-align:right; padding:8px 24px 0;}
+  .btn-reservar{display:inline-block; margin-top:12px; background:var(--laranja); color:#fff; padding:10px 18px; border-radius:8px; font-weight:600; font-size:14px;}
+  .nota-afiliado{font-size:13px; color:var(--texto-suave); margin-top:16px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">rota <span>sul</span></div>
+    <div class="navlinks">
+      <a href="#fazer">o que fazer</a>
+      <a href="#sabores">sabores</a>
+      <a href="#agenda">agenda</a>
+      <a href="#ficar">onde ficar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="eyebrow">serra gaúcha · rio grande do sul</div>
+    <h1>Gramado</h1>
+    <p>Entre chalés de pedra e neblina de inverno, a cidade que virou sinônimo de romantismo na serra gaúcha guarda tanto os clássicos quanto rotas que só quem mora aqui conhece.</p>
+    <div class="hero-tags">
+      <span class="tag">romântico</span>
+      <span class="tag">gastronomia</span>
+      <span class="tag">inverno</span>
+      <span class="tag">natureza</span>
+    </div>
+  </div>
+</header>
+
+<figure style="margin:0;">
+  <img class="hero-foto" src="/imagens/gramado.jpg" alt="Lago Negro em Gramado, com pedalinhos em forma de cisne">
+  <figcaption class="foto-legenda">Imagem fotográfica gerada por IA — Rota Sul</figcaption>
+</figure>
+
+<section class="editorial">
+  <div class="container">
+    <div class="eyebrow">abertura</div>
+    <p>Gramado não se explica em uma frase de efeito — ela se sente no cheiro de lenha queimando, no vidro embaçado das cafeterias e na luz baixa que cai sobre a Rua Coberta às seis da tarde. É uma cidade pequena que aprendeu a receber sem perder o sotaque, onde arquitetura enxaimel e cultura local convivem com o turismo que a sustenta há décadas.</p>
+  </div>
+</section>
+
+<section id="fazer">
+  <div class="container">
+    <div class="eyebrow">o que fazer</div>
+    <h2>Roteiros pela cidade</h2>
+    <div class="grid2">
+      <div class="card">
+        <span class="badge">natureza</span>
+        <h3>Lago Negro</h3>
+        <p>Lago de águas escuras cercado de pinheiros, com pedalinhos em forma de cisne e trilhas ao redor.</p>
+      </div>
+      <div class="card">
+        <span class="badge">família</span>
+        <h3>Mini Mundo</h3>
+        <p>Parque ao ar livre com réplicas em miniatura de construções famosas do Brasil e do mundo.</p>
+      </div>
+      <div class="card">
+        <span class="badge">cultura</span>
+        <h3>Rua Coberta</h3>
+        <p>Passarela de compras e artesanato local, ponto de encontro tradicional ao entardecer.</p>
+      </div>
+      <div class="card">
+        <span class="badge">parques</span>
+        <h3>Snowland</h3>
+        <p>Parque de neve indoor com pista de esqui, patinação no gelo e neve de verdade o ano inteiro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sabores">
+  <div class="container">
+    <div class="eyebrow">sabores da região</div>
+    <h2>O que comer em Gramado</h2>
+    <div class="sabores-row">
+      <div class="sabor"><h3>Fondue de queijo</h3><p>Tradição de inverno, servida em quase toda a cidade após as 18h.</p></div>
+      <div class="sabor"><h3>Café colonial</h3><p>Mesa farta de cafés da tarde com receitas de origem italiana e alemã.</p></div>
+      <div class="sabor"><h3>Cuca de uva</h3><p>Doce típico da colônia, vendido em padarias locais o ano inteiro.</p></div>
+      <div class="sabor"><h3>Vinho da serra</h3><p>Rótulos de pequenas vinícolas da Serra Gaúcha, região vizinha a Gramado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="container">
+    <div class="eyebrow">agenda e eventos</div>
+    <h2>Nos próximos dias</h2>
+    <div class="evento">
+      <div class="data"><strong>22</strong>OUT</div>
+      <div>
+        <h3>Natal Luz 2026/2027</h3>
+        <p>Temporada de 22 de outubro de 2026 a 17 de janeiro de 2027, com acendimento das luzes todos os dias às 20h. Consulte a programação oficial.</p>
+      </div>
+    </div>
+    <div class="evento">
+      <div class="data"><strong>QUI</strong> e SÁB</div>
+      <div>
+        <h3>Nativitaten — show do lago</h3>
+        <p>Espetáculo no lago do Serra Park, às 20h, às quintas e aos sábados, até 9 de janeiro de 2027. Consulte a programação oficial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ficar">
+  <div class="container">
+    <div class="eyebrow">onde ficar</div>
+    <h2>Hospedagem recomendada</h2>
+    <div class="hotel">
+      <div>
+        <h3>Hotel das Hortênsias</h3>
+        <p>Hotel em estilo bávaro no centro, a poucos minutos a pé da Rua Coberta, com café da manhã incluso.</p>
+        <!-- AFILIADO (Trivago ou similar): cole o link de afiliado no botão abaixo e remova este comentário
+        <a class="btn-reservar" href="COLE-AQUI-O-LINK-DE-AFILIADO" target="_blank" rel="nofollow sponsored">Ver ofertas e reservar</a>
+        -->
+      </div>
+    </div>
+    <div class="hotel">
+      <div>
+        <h3>Casa da Montanha</h3>
+        <p>Hotel no centro de Gramado, com quartos aconchegantes para o inverno.</p>
+        <!-- AFILIADO (Trivago ou similar): cole o link de afiliado no botão abaixo e remova este comentário
+        <a class="btn-reservar" href="COLE-AQUI-O-LINK-DE-AFILIADO" target="_blank" rel="nofollow sponsored">Ver ofertas e reservar</a>
+        -->
+      </div>
+    </div>
+    <p class="nota-afiliado">Os links de reserva por afiliado serão adicionados em breve.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="eyebrow">informações práticas</div>
+    <div class="grid3">
+      <div class="info-item"><div class="rotulo">clima</div><div class="valor">frio, 4°C a 14°C no inverno</div></div>
+      <div class="info-item"><div class="rotulo">como chegar</div><div class="valor">120 km de Porto Alegre</div></div>
+      <div class="info-item"><div class="rotulo">melhor época</div><div class="valor">junho a agosto</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="recomenda">
+      <div class="eyebrow">rota sul recomenda</div>
+      <p>Chegue em Gramado no fim da tarde, deixe o carro na pousada e caminhe até a Rua Coberta a pé — é assim que a cidade se apresenta melhor, sem pressa.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex; justify-content:space-between; width:100%;">
+    <span>© 2026 Rota Sul</span>
+    <a href="/privacidade">Política de Privacidade</a> <a href="https://portal-rima-magazine-br.netlify.app">Portal Rima</a>
+  </div>
+</footer>
+
+</body>
+</html>
