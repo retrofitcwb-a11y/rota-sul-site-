@@ -54,12 +54,52 @@
   @media (max-width:480px){ .grid-cidades{grid-template-columns:1fr;} }
   .cidade-card img{width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:12px; display:block;}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rota-sul.netlify.app/#org",
+      "name": "Rota Sul",
+      "description": "Guias das cidades do Paraná, Santa Catarina e Rio Grande do Sul.",
+      "url": "https://rota-sul.netlify.app/",
+      "founder": {
+        "@type": "Person",
+        "name": "Ricardo Rodrigues",
+        "description": "Empreendedor e criador de conteúdo. Pessoas, cultura e desenvolvimento.",
+        "sameAs": [
+          "https://www.instagram.com/ricardo_rdsilva/",
+          "https://www.threads.com/@ricardo_rdsilva",
+          "https://www.pinterest.com/retrofitcwb/"
+        ]
+      },
+      "sameAs": [
+        "https://www.instagram.com/ricardo_rdsilva/",
+        "https://www.threads.com/@ricardo_rdsilva",
+        "https://www.pinterest.com/retrofitcwb/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rota-sul.netlify.app/#site",
+      "name": "Rota Sul",
+      "url": "https://rota-sul.netlify.app/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://rota-sul.netlify.app/#org"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <nav>
   <div class="container">
     <div class="logo"><a href="/">rota <span>sul</span></a></div>
+    <div style="display:flex; gap:22px; font-size:14px; font-weight:500;"><a href="/sobre" style="text-decoration:none; color:var(--texto-suave);">sobre</a></div>
   </div>
 </nav>
 
@@ -110,6 +150,15 @@
       <a class="cidade-card" href="/umuarama"><img src="/imagens/umuarama.jpg" alt="Lago Aratimbó em Umuarama"><div class="regiao">noroeste do paraná</div><h3>Umuarama</h3></a>
       <a class="cidade-card" href="/paranavai"><img src="/imagens/paranavai.jpg" alt="Parque do Ingá em Paranavaí"><div class="regiao">noroeste do paraná</div><h3>Paranavaí</h3></a>
     </div>
+  </div>
+</section>
+
+
+<section style="padding:0 0 56px;">
+  <div class="container">
+    <p class="eyebrow">da editora</p>
+    <h2 style="margin:12px 0 8px;"><a href="/praias-litoral-parana-bate-volta">5 praias do litoral do Paraná para bate-volta sem dormir fora — e o trem que desce a serra</a></h2>
+    <p style="color:var(--texto-suave); max-width:640px;">Por Clara Menezes, editora da Rota Sul. Sair de manhã, passar o dia no mar e dormir em casa.</p>
   </div>
 </section>
 
